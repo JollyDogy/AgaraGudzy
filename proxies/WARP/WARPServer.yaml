@@ -210,89 +210,89 @@ warp-common6: &warp-common6
 
 proxies:
 - name: "🇵🇱 Польша QUIC-sd"
-  <<: *warp-masque
-  server: pl.tribukvy.ltd
+  <<: *warp-masque 
+  server: tel.pl.llimonix.pw
   port: 443
 - name: "🇵🇱 Польша H2-sd"
   <<: *warp-masque
-  server: tel.pl.tribukvy.ltd
+  server: tel.pl.llimonix.pw
   port: 443
   network: h2
 
 - name: "🇵🇱 Польша_2 QUIC-sd"
   <<: *warp-masque2
-  server: pl.tribukvy.ltd
+  server: tel.pl.llimonix.pw
   port: 443
 - name: "🇵🇱 Польша_2 H2-sd"
   <<: *warp-masque2
-  server: pl.tribukvy.ltd
+  server: tel.pl.llimonix.pw
   port: 443
   network: h2
 
 - name: "🇵🇱 Польша AWG-sd"
   <<: *warp-common
-  server: pl.tribukvy.ltd
+  server: tel.pl.llimonix.pw
   port: 4500
 - name: "🇵🇱 Польша_2 AWG-sd"
   <<: *warp-common2
   server: pl.tribukvy.ltd
   port: 4500
 
-- name: "🇩🇪 Германия QUIC-sd"
+- name: "🇩🇪 Германия QUIC-sd" 
   <<: *warp-masque3
-  server: de.tribukvy.ltd
+  server: tel.de.llimonix.pw
   port: 443
 - name: "🇩🇪 Германия H2-sd"
   <<: *warp-masque3
-  server: de.tribukvy.ltd
+  server: tel.de.llimonix.pw
   port: 443
   network: h2
   
 - name: "🇩🇪 Германия_2 QUIC-sd"
   <<: *warp-masque4
-  server: de.tribukvy.ltd
+  server: tel.de.llimonix.pw
   port: 443
 - name: "🇩🇪 Германия_2 H2-sd"
   <<: *warp-masque4
-  server: de.tribukvy.ltd
+  server: tel.de.llimonix.pw
   port: 443
   network: h2
 
 - name: "🇩🇪 Германия AWG-sd"
   <<: *warp-common3
-  server: de.tribukvy.ltd
+  server: tel.de.llimonix.pw
   port: 4500
 
 - name: "🇩🇪 Германия_2 AWG-sd"
   <<: *warp-common4
-  server: de.tribukvy.ltd
+  server: tel.de.llimonix.pw
   port: 4500  
 
-- name: "🇫🇮 Финляндия AWG-sd"
+- name: "🇫🇮 Финляндия AWG-sd" 
   <<: *warp-common5
-  server: fi.tribukvy.ltd
+  server: tel.fi.llimonix.pw
   port: 4500
 - name: "🇫🇮 Финляндия QUIC-sd"
   <<: *warp-masque5
-  server: fi.tribukvy.ltd
+  server: tel.fi.llimonix.pw
   port: 443
 - name: "🇫🇮 Финляндия H2-sd"
   <<: *warp-masque5
-  server: fi.tribukvy.ltd
+  server: tel.fi.llimonix.pw
   port: 443
   network: h2
 
 - name: "🇫🇮 Финляндия_2 AWG-sd"
   <<: *warp-common6
-  server: fi.tribukvy.ltd
+  server: tel.fi.llimonix.pw
   port: 4500
 - name: "🇫🇮 Финляндия_2 QUIC-sd"
   <<: *warp-masque6
-  server: fi.tribukvy.ltd
+  server: tel.fi.llimonix.pw
   port: 443
 - name: "🇫🇮 Финляндия_2 H2-sd"
   <<: *warp-masque6
-  server: fi.tribukvy.ltd
+  server: tel.fi.llimonix.pw
   port: 443
   network: h2
   
@@ -300,87 +300,87 @@ proxies:
 
 - name: "🇵🇱 Польша QUIC"
   <<: *warp-masque
-  server: tel.pl.tribukvy.ltd
+  server: tel.pl.llimonix.pw
   port: 443
 - name: "🇵🇱 Польша H2"
   <<: *warp-masque
-  server: tel.pl.tribukvy.ltd
+  server: tel.pl.llimonix.pw
   port: 443
   network: h2
 
 - name: "🇵🇱 Польша_2 QUIC"
   <<: *warp-masque2
-  server: tel.pl.tribukvy.ltd
+  server: tel.pl.llimonix.pw
   port: 443
 - name: "🇵🇱 Польша_2 H2"
   <<: *warp-masque2
-  server: tel.pl.tribukvy.ltd
+  server: tel.pl.llimonix.pw
   port: 443
   network: h2
 
 - name: "🇵🇱 Польша AWG"
   <<: *warp-common
-  server: tel.pl.tribukvy.ltd
+  server: tel.pl.llimonix.pw
   port: 4500
 - name: "🇵🇱 Польша_2 AWG"
   <<: *warp-common2
-  server: tel.pl.tribukvy.ltd
+  server: tel.pl.llimonix.pw
   port: 4500
 
 - name: "🇩🇪 Германия QUIC"
   <<: *warp-masque3
-  server: tel.de.tribukvy.ltd
+  server: tel.de.llimonix.pw
   port: 443
 - name: "🇩🇪 Германия H2"
   <<: *warp-masque3
-  server: tel.de.tribukvy.ltd
+  server: tel.de.llimonix.pw
   port: 443
   network: h2
   
 - name: "🇩🇪 Германия_2 QUIC"
   <<: *warp-masque4
-  server: tel.de.tribukvy.ltd
+  server: tel.de.llimonix.pw
   port: 443
 - name: "🇩🇪 Германия_2 H2"
   <<: *warp-masque4
-  server: tel.de.tribukvy.ltd
+  server: tel.de.llimonix.pw
   port: 443
   network: h2
 
 - name: "🇩🇪 Германия AWG"
   <<: *warp-common3
-  server: tel.de.tribukvy.ltd
+  server: tel.de.llimonix.pw
   port: 4500
 
 - name: "🇩🇪 Германия_2 AWG"
   <<: *warp-common4
-  server: tel.de.tribukvy.ltd
+  server: tel.de.llimonix.pw
   port: 4500  
 
 - name: "🇫🇮 Финляндия AWG"
   <<: *warp-common5
-  server: tel.fi.tribukvy.ltd
+  server: tel.fi.llimonix.pw
   port: 4500
 - name: "🇫🇮 Финляндия QUIC"
   <<: *warp-masque5
-  server: tel.fi.tribukvy.ltd
+  server: tel.fi.llimonix.pw
   port: 443
 - name: "🇫🇮 Финляндия H2"
   <<: *warp-masque5
-  server: tel.fi.tribukvy.ltd
+  server: tel.fi.llimonix.pw
   port: 443
   network: h2
 
 - name: "🇫🇮 Финляндия_2 AWG"
   <<: *warp-common6
-  server: tel.fi.tribukvy.ltd
+  server: tel.fi.llimonix.pw
   port: 4500
 - name: "🇫🇮 Финляндия_2 QUIC"
   <<: *warp-masque6
-  server: tel.fi.tribukvy.ltd
+  server: tel.fi.llimonix.pw
   port: 443
 - name: "🇫🇮 Финляндия_2 H2"
   <<: *warp-masque6
-  server: tel.fi.tribukvy.ltd
+  server: tel.fi.llimonix.pw
   port: 443
   network: h2
