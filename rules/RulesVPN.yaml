@@ -19,8 +19,8 @@ payload:
   - PROCESS-NAME,chrome.exe
   - PROCESS-NAME,browser.exe  
   - PROCESS-NAME,msedge.exe
-  - PROCESS-NAME,yandex.exe
-
+  - PROCESS-NAME,yandex.exe 
+  - PROCESS-NAME,zen.exe
   - PROCESS-NAME,opera_gx
   - PROCESS-NAME,opera_GX
   - PROCESS-NAME,operagx
