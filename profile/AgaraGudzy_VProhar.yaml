@@ -140,10 +140,10 @@ rules:
   - PROCESS-NAME,RPM-RolePlay.exe,WARP
   #- PROCESS-NAME,PEAK.exe,WARP
 #VALORANT
-  - "PROCESS-NAME,Riot Client.exe,WARP"
-  - PROCESS-NAME,RiotClient.exe,WARP
+  #- "PROCESS-NAME,Riot Client.exe,WARP"
+  #- PROCESS-NAME,RiotClient.exe,WARP
   #- PROCESS-NAME,VALORANT-Win64-Shipping.exe,VPN
-  - PROCESS-NAME,RiotClientServices.exe,WARP
+  #- PROCESS-NAME,RiotClientServices.exe,WARP
 #YouTube
   # DOMAIN-KEYWORD,youtube.com,DIRECT
   - DOMAIN-KEYWORD,ytimg,WARPServer
