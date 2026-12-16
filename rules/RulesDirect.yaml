@@ -67,5 +67,6 @@ payload:
   - DOMAIN-KEYWORD,wildberries
   - DOMAIN-KEYWORD,aliexpress
 #EXE
+  - PROCESS-NAME,VALORANT-Win64-Shipping.exe
   - PROCESS-NAME,obs64.exe
   - PROCESS-NAME,obs-browser-page.exe
