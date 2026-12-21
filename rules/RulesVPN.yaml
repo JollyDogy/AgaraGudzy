@@ -31,6 +31,7 @@ payload:
   - PROCESS-NAME,msedge
   - PROCESS-NAME,yandex
   #EXE
+  "- PROCESS-NAME,Content Warning.exe"
   - PROCESS-NAME,TOTClient-Win64-Shipping.exe
   - PROCESS-NAME,PenguinHotel-Win64-Shipping.exe 
   - PROCESS-NAME,Overwolf.exe,WARP
